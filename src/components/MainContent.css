@@ -1,0 +1,138 @@
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: white;
+}
+
+.location-bar {
+  background: #edf2f7;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #2d3748;
+  border: 1px solid #e2e8f0;
+}
+
+.files-table {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.table-header {
+  display: flex;
+  background: #f7fafc;
+  padding: 12px 15px;
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: 600;
+  color: #4a5568;
+  font-size: 14px;
+}
+
+.col-name { flex: 3; }
+.col-date { flex: 2; }
+.col-type { flex: 2; }
+.col-size { flex: 1; text-align: right; }
+
+.file-row {
+  display: flex;
+  padding: 10px 15px;
+  border-bottom: 1px solid #f1f5f9;
+  align-items: center;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+.file-row:hover {
+  background: #f8fafc;
+}
+
+.file-row.active {
+  background: #ebf8ff;
+  border-left: 3px solid #4299e1;
+}
+
+.file-row .col-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-icon {
+  color: #4299e1;
+  font-size: 16px;
+}
+
+.copy-operation {
+  background: #f0fff4;
+  border: 1px solid #9ae6b4;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 25px;
+}
+
+.copy-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: #22543d;
+  font-weight: 500;
+}
+
+.copy-icon {
+  color: #38a169;
+}
+
+.progress-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 15px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.progress-info {
+  flex: 1;
+}
+
+.speed-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4a5568;
+  font-size: 14px;
+}
+
+.speed-icon {
+  color: #4299e1;
+}
+
+.current-file {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.file-name, .time-remaining, .items-remaining {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+.time-remaining {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #2d3748;
+}
+
+.clock-icon {
+  color: #ed8936;
+}
